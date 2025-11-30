@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription Plans - Precision Printers</title>
+    <meta name="description" content="Save more with monthly subscription plans. Get premium 3D printed products delivered every month at incredible value.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="nav-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h1>Precision<span>Printers</span></h1>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="products.html" class="nav-link">Products</a></li>
+                    <li><a href="subscriptions.html" class="nav-link active">Subscriptions</a></li>
+                    <li><a href="index.html#about" class="nav-link">About</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                    <li class="cart-icon">
+                        <a href="#cart" class="nav-link cart-button">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Subscription Hero -->
+        <section class="subscription-hero">
+            <div class="container">
+                <div class="subscription-hero-content">
+                    <div class="hero-badge">
+                        <span class="pulse-dot"></span>
+                        <span>Save Up to 30%</span>
+                    </div>
+                    <h1 class="subscription-hero-title">
+                        Choose Your <span class="gradient-text">Subscription</span> Plan
+                    </h1>
+                    <p class="subscription-hero-subtitle">Get more value every month with our flexible subscription plans. Cancel anytime, no commitments.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Plans Section -->
+        <section class="pricing-section">
+            <div class="container">
+                <div class="pricing-grid">
+                    <!-- Basic Plan -->
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <div class="plan-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <h3 class="plan-name">Basic</h3>
+                            <p class="plan-description">Perfect for hobbyists</p>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">10</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <div class="pricing-value">
+                            <div class="value-badge">
+                                <i class="fas fa-gift"></i>
+                                <span>$15 Credit Value</span>
+                            </div>
+                            <div class="savings">Save $5 every month</div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>$15 monthly credit</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>Access to all products</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>Standard shipping included</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>Monthly exclusive deals</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>Cancel anytime</span>
+                            </li>
+                        </ul>
+                        <button class="btn-subscribe" data-plan="basic">
+                            <span>Subscribe to Basic</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Pro Plan (Featured) -->
+                    <div class="pricing-card featured">
+                        <div class="featured-ribbon">
+                            <i class="fas fa-crown"></i>
+                            <span>Most Popular</span>
+                        </div>
+                        <div class="pricing-header">
+                            <div class="plan-icon">
+                                <i class="fas fa-crown"></i>
+                            </div>
+                            <h3 class="plan-name">Pro</h3>
+                            <p class="plan-description">Best for regular makers</p>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">20</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <div class="pricing-value">
+                            <div class="value-badge pro">
+                                <i class="fas fa-gift"></i>
+                                <span>$30 Credit Value</span>
+                            </div>
+                            <div class="savings">Save $10 every month</div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>$30 monthly credit</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>Priority access to new products</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>Free express shipping</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>15% off additional purchases</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>Monthly exclusive deals</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>Priority customer support</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>Cancel anytime</span>
+                            </li>
+                        </ul>
+                        <button class="btn-subscribe" data-plan="pro">
+                            <span>Subscribe to Pro</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Premium Plan -->
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <div class="plan-icon premium">
+                                <i class="fas fa-gem"></i>
+                            </div>
+                            <h3 class="plan-name">Premium</h3>
+                            <p class="plan-description">Maximum value for power users</p>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">35</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <div class="pricing-value">
+                            <div class="value-badge premium">
+                                <i class="fas fa-gift"></i>
+                                <span>$50 Credit Value</span>
+                            </div>
+                            <div class="savings">Save $15 every month</div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>$50 monthly credit</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>Early access to new products</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>Free express shipping</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>20% off additional purchases</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>Monthly exclusive deals</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>Priority customer support</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>Custom design consultation</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check"></i>
+                                <span>Cancel anytime</span>
+                            </li>
+                        </ul>
+                        <button class="btn-subscribe" data-plan="premium">
+                            <span>Subscribe to Premium</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="how-it-works-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Simple Process</span>
+                    <h2 class="section-title">How It <span class="gradient-text">Works</span></h2>
+                </div>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <div class="step-icon">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                        <h3>Choose Your Plan</h3>
+                        <p>Select the subscription plan that fits your needs and budget.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <div class="step-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h3>Subscribe</h3>
+                        <p>Complete your subscription with secure payment processing.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <div class="step-icon">
+                            <i class="fas fa-shopping-bag"></i>
+                        </div>
+                        <h3>Shop & Save</h3>
+                        <p>Use your monthly credits on any products. Credits rollover!</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">4</div>
+                        <div class="step-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3>Get Delivered</h3>
+                        <p>Receive your precision-crafted products with fast shipping.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Questions?</span>
+                    <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+                </div>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How do subscription credits work?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Each month, you receive credits to spend on any products in our store. Credits never expire and roll over month to month, so you can save up for larger purchases!</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Can I cancel my subscription anytime?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! There are no long-term commitments. You can cancel your subscription at any time from your account dashboard, and you'll retain access until the end of your billing period.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>What happens to unused credits?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Your credits never expire! Any unused credits automatically roll over to the next month. If you cancel, you'll have 90 days to use your remaining credits.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Can I upgrade or downgrade my plan?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutely! You can change your plan at any time. Upgrades take effect immediately, and downgrades take effect at the start of your next billing cycle.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Do I get discounts on products outside my credits?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! Pro subscribers get 15% off, and Premium subscribers get 20% off all additional purchases beyond their monthly credits.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Is shipping included?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Basic plan includes standard shipping. Pro and Premium plans include free express shipping on all orders!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to Start <span class="gradient-text">Saving?</span></h2>
+                    <p>Join hundreds of makers who are getting more value every month</p>
+                    <div class="cta-buttons">
+                        <a href="#" class="btn btn-primary btn-large">
+                            <span>Choose Your Plan</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="index.html#contact" class="btn btn-secondary btn-large">
+                            <span>Contact Us</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shopping Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Shopping Cart</h2>
+                <button class="modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="cart-items">
+                <div class="empty-cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <p>Your cart is empty</p>
+                </div>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total</span>
+                    <span class="total-amount">$<span id="cart-total">0.00</span></span>
+                </div>
+                <div class="cart-actions">
+                    <button class="btn btn-secondary">Continue Shopping</button>
+                    <button class="btn btn-primary">
+                        <span>Checkout</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-bg"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-cube"></i>
+                        <h3>Precision Printers</h3>
+                    </div>
+                    <p>Pioneering the future of 3D printing in Kansas City, Kansas.</p>
+                    <div class="footer-newsletter">
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email" required>
+                            <button type="submit">
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Products</h4>
+                        <ul>
+                            <li><a href="products.html">All Products</a></li>
+                            <li><a href="subscriptions.html">Subscriptions</a></li>
+                            <li><a href="products.html">Mechanical Parts</a></li>
+                            <li><a href="products.html">Accessories</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="index.html#about">About Us</a></li>
+                            <li><a href="index.html#about">Technology</a></li>
+                            <li><a href="index.html#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="index.html#contact">Help Center</a></li>
+                            <li><a href="index.html#contact">Shipping Info</a></li>
+                            <li><a href="index.html#contact">Returns</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Precision Printers. Crafted with <i class="fas fa-heart"></i> in Kansas City, Kansas</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products - Precision Printers</title>
+    <meta name="description" content="Browse our complete catalog of precision 3D printed products. Mechanical parts, accessories, organizers, and custom designs.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="nav-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h1>Precision<span>Printers</span></h1>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="products.html" class="nav-link active">Products</a></li>
+                    <li><a href="subscriptions.html" class="nav-link">Subscriptions</a></li>
+                    <li><a href="index.html#about" class="nav-link">About</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                    <li class="cart-icon">
+                        <a href="#cart" class="nav-link cart-button">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Products Page Hero -->
+        <section class="products-hero">
+            <div class="container">
+                <div class="products-hero-content">
+                    <h1 class="products-hero-title">
+                        Our <span class="gradient-text">Product</span> Catalog
+                    </h1>
+                    <p class="products-hero-subtitle">Explore our complete collection of precision-engineered 3D printed products</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Catalog Section -->
+        <section class="products-catalog-section">
+            <div class="container">
+                <!-- Search and Filter Bar -->
+                <div class="products-controls">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="product-search" placeholder="Search products...">
+                    </div>
+                    <div class="filter-controls">
+                        <div class="filter-group">
+                            <label>Category:</label>
+                            <div class="filter-tabs">
+                                <button class="filter-tab active" data-filter="all">All</button>
+                                <button class="filter-tab" data-filter="mechanical">Mechanical</button>
+                                <button class="filter-tab" data-filter="accessories">Accessories</button>
+                                <button class="filter-tab" data-filter="storage">Storage</button>
+                                <button class="filter-tab" data-filter="custom">Custom</button>
+                            </div>
+                        </div>
+                        <div class="sort-group">
+                            <label for="sort-select">Sort By:</label>
+                            <select id="sort-select" class="sort-select">
+                                <option value="featured">Featured</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="rating">Highest Rated</option>
+                                <option value="newest">Newest First</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="products-grid" id="all-products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card" data-category="mechanical" data-price="24.99" data-rating="4.9">
+                        <div class="product-inner">
+                            <div class="product-image">
+                                <div class="product-badge badge-new">New</div>
+                                <img src="images/gear-set.jpg" alt="Precision Gear Set" loading="lazy">
+                                <div class="product-overlay">
+                                    <button class="overlay-btn">
+                                        <i class="fas fa-search-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-meta">
+                                    <span class="product-category">Mechanical</span>
+                                    <div class="product-rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.9</span>
+                                    </div>
+                                </div>
+                                <h3 class="product-title">Precision Gear Set</h3>
+                                <p class="product-description">High-tolerance gear system with aerospace-grade precision.</p>
+                                <div class="product-footer">
+                                    <div class="product-price">
+                                        <span class="price-currency">$</span>
+                                        <span class="price-value">24</span>
+                                        <span class="price-decimal">.99</span>
+                                    </div>
+                                    <button class="btn-add-to-cart" data-product="gear-set">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>Add to Cart</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card" data-category="accessories" data-price="19.99" data-rating="4.8">
+                        <div class="product-inner">
+                            <div class="product-image">
+                                <div class="product-badge badge-popular">Popular</div>
+                                <img src="images/phone-stand.jpg" alt="Adjustable Phone Stand" loading="lazy">
+                                <div class="product-overlay">
+                                    <button class="overlay-btn">
+                                        <i class="fas fa-search-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-meta">
+                                    <span class="product-category">Accessories</span>
+                                    <div class="product-rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.8</span>
+                                    </div>
+                                </div>
+                                <h3 class="product-title">Adjustable Phone Stand</h3>
+                                <p class="product-description">360° rotation with magnetic mounting system.</p>
+                                <div class="product-footer">
+                                    <div class="product-price">
+                                        <span class="price-currency">$</span>
+                                        <span class="price-value">19</span>
+                                        <span class="price-decimal">.99</span>
+                                    </div>
+                                    <button class="btn-add-to-cart" data-product="phone-stand">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>Add to Cart</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card" data-category="storage" data-price="14.99" data-rating="4.7">
+                        <div class="product-inner">
+                            <div class="product-image">
+                                <div class="product-badge badge-sale">-25%</div>
+                                <img src="images/tool-organizer.jpg" alt="Tool Organizer" loading="lazy">
+                                <div class="product-overlay">
+                                    <button class="overlay-btn">
+                                        <i class="fas fa-search-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-meta">
+                                    <span class="product-category">Storage</span>
+                                    <div class="product-rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.7</span>
+                                    </div>
+                                </div>
+                                <h3 class="product-title">Tool Organizer Tray</h3>
+                                <p class="product-description">Modular stackable system with custom dividers.</p>
+                                <div class="product-footer">
+                                    <div class="product-price">
+                                        <span class="price-currency">$</span>
+                                        <span class="price-value">14</span>
+                                        <span class="price-decimal">.99</span>
+                                        <span class="price-original">$19.99</span>
+                                    </div>
+                                    <button class="btn-add-to-cart" data-product="tool-organizer">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>Add to Cart</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card" data-category="custom" data-price="29.99" data-rating="5.0">
+                        <div class="product-inner">
+                            <div class="product-image">
+                                <div class="product-badge badge-custom">Custom</div>
+                                <img src="images/custom-figurine.jpg" alt="Custom Figurine" loading="lazy">
+                                <div class="product-overlay">
+                                    <button class="overlay-btn">
+                                        <i class="fas fa-search-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-meta">
+                                    <span class="product-category">Custom</span>
+                                    <div class="product-rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>5.0</span>
+                                    </div>
+                                </div>
+                                <h3 class="product-title">Custom Miniature</h3>
+                                <p class="product-description">Your design brought to life with stunning detail.</p>
+                                <div class="product-footer">
+                                    <div class="product-price">
+                                        <span class="price-currency">$</span>
+                                        <span class="price-value">29</span>
+                                        <span class="price-decimal">.99+</span>
+                                    </div>
+                                    <button class="btn-add-to-cart" data-product="custom-figurine">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>Add to Cart</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card" data-category="mechanical" data-price="34.99" data-rating="4.9">
+                        <div class="product-inner">
+                            <div class="product-image">
+                                <img src="images/bearing-holder.jpg" alt="Bearing Holder" loading="lazy">
+                                <div class="product-overlay">
+                                    <button class="overlay-btn">
+                                        <i class="fas fa-search-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-meta">
+                                    <span class="product-category">Mechanical</span>
+                                    <div class="product-rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.9</span>
+                                    </div>
+                                </div>
+                                <h3 class="product-title">Bearing Holder Set</h3>
+                                <p class="product-description">Universal bearing mounting system for various sizes.</p>
+                                <div class="product-footer">
+                                    <div class="product-price">
+                                        <span class="price-currency">$</span>
+                                        <span class="price-value">34</span>
+                                        <span class="price-decimal">.99</span>
+                                    </div>
+                                    <button class="btn-add-to-cart" data-product="bearing-holder">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>Add to Cart</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card" data-category="accessories" data-price="16.99" data-rating="4.6">
+                        <div class="product-inner">
+                            <div class="product-image">
+                                <img src="images/cable-manager.jpg" alt="Cable Manager" loading="lazy">
+                                <div class="product-overlay">
+                                    <button class="overlay-btn">
+                                        <i class="fas fa-search-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-meta">
+                                    <span class="product-category">Accessories</span>
+                                    <div class="product-rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.6</span>
+                                    </div>
+                                </div>
+                                <h3 class="product-title">Cable Management Kit</h3>
+                                <p class="product-description">Elegant cable routing solution for clean desk setups.</p>
+                                <div class="product-footer">
+                                    <div class="product-price">
+                                        <span class="price-currency">$</span>
+                                        <span class="price-value">16</span>
+                                        <span class="price-decimal">.99</span>
+                                    </div>
+                                    <button class="btn-add-to-cart" data-product="cable-manager">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>Add to Cart</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="product-card" data-category="storage" data-price="22.99" data-rating="4.8">
+                        <div class="product-inner">
+                            <div class="product-image">
+                                <div class="product-badge badge-new">New</div>
+                                <img src="images/desk-organizer.jpg" alt="Desk Organizer" loading="lazy">
+                                <div class="product-overlay">
+                                    <button class="overlay-btn">
+                                        <i class="fas fa-search-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-meta">
+                                    <span class="product-category">Storage</span>
+                                    <div class="product-rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.8</span>
+                                    </div>
+                                </div>
+                                <h3 class="product-title">Modular Desk Organizer</h3>
+                                <p class="product-description">Customizable compartments for all office supplies.</p>
+                                <div class="product-footer">
+                                    <div class="product-price">
+                                        <span class="price-currency">$</span>
+                                        <span class="price-value">22</span>
+                                        <span class="price-decimal">.99</span>
+                                    </div>
+                                    <button class="btn-add-to-cart" data-product="desk-organizer">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>Add to Cart</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="product-card" data-category="accessories" data-price="12.99" data-rating="4.5">
+                        <div class="product-inner">
+                            <div class="product-image">
+                                <div class="product-badge badge-sale">-35%</div>
+                                <img src="images/headphone-stand.jpg" alt="Headphone Stand" loading="lazy">
+                                <div class="product-overlay">
+                                    <button class="overlay-btn">
+                                        <i class="fas fa-search-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-meta">
+                                    <span class="product-category">Accessories</span>
+                                    <div class="product-rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.5</span>
+                                    </div>
+                                </div>
+                                <h3 class="product-title">Headphone Stand</h3>
+                                <p class="product-description">Premium desk stand with cable management built-in.</p>
+                                <div class="product-footer">
+                                    <div class="product-price">
+                                        <span class="price-currency">$</span>
+                                        <span class="price-value">12</span>
+                                        <span class="price-decimal">.99</span>
+                                        <span class="price-original">$19.99</span>
+                                    </div>
+                                    <button class="btn-add-to-cart" data-product="headphone-stand">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>Add to Cart</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- No Results Message -->
+                <div id="no-results" class="no-results" style="display: none;">
+                    <i class="fas fa-search"></i>
+                    <h3>No Products Found</h3>
+                    <p>Try adjusting your search or filters</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shopping Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Shopping Cart</h2>
+                <button class="modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="cart-items">
+                <div class="empty-cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <p>Your cart is empty</p>
+                </div>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total</span>
+                    <span class="total-amount">$<span id="cart-total">0.00</span></span>
+                </div>
+                <div class="cart-actions">
+                    <button class="btn btn-secondary">Continue Shopping</button>
+                    <button class="btn btn-primary">
+                        <span>Checkout</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-bg"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-cube"></i>
+                        <h3>Precision Printers</h3>
+                    </div>
+                    <p>Pioneering the future of 3D printing in Kansas City, Kansas.</p>
+                    <div class="footer-newsletter">
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email" required>
+                            <button type="submit">
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Products</h4>
+                        <ul>
+                            <li><a href="products.html">All Products</a></li>
+                            <li><a href="subscriptions.html">Subscriptions</a></li>
+                            <li><a href="products.html">Mechanical Parts</a></li>
+                            <li><a href="products.html">Accessories</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="index.html#about">About Us</a></li>
+                            <li><a href="index.html#about">Technology</a></li>
+                            <li><a href="index.html#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="index.html#contact">Help Center</a></li>
+                            <li><a href="index.html#contact">Shipping Info</a></li>
+                            <li><a href="index.html#contact">Returns</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Precision Printers. Crafted with <i class="fas fa-heart"></i> in Kansas City, Kansas</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
